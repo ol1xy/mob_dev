@@ -6,12 +6,7 @@
       <change beforePath="$PROJECT_DIR$/out/figures.jar" beforeDir="false" afterPath="$PROJECT_DIR$/out/figures.jar" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/out/production/Figure/Circle.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Figure/Circle.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/out/production/Figure/MainKt.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Figure/MainKt.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Figure/Rect.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Figure/Rect.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/Figure/Square.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Figure/Square.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Circle.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Circle.kt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Rect.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Rect.kt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Square.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/Square.kt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

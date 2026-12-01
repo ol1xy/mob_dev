@@ -1,18 +1,28 @@
 fun main() {
+    val rect = Rect(4, 3, 4, 2)
+    val square = Square(4, 3, 5)
+    val circle = Circle(4, 3, 13)
 
-    // интерфейсы удобно использовать в коллекциях
-    val figures: Array<Movable>
-    val f: Transforming = Rect(4,3,4,2)
-    f.rotate(RotateDirection.Clockwise, 3, -3)
+    val transformingFigures: Array<Figure> = arrayOf(rect, square, circle)
 
-    val c: Circle = Circle(4,3, 13)
-    c.rotate(RotateDirection.Clockwise, 3, -3)
+    for (item in transformingFigures) {
+        println("Init: $item")
+        if (item is Movable) item.move(12, 2); println("After moving: $item")
+        if (item is Transforming) {
+            item.rotate(RotateDirection.Clockwise, 3, -3)
+            println("Clockwise rotated: $item")
 
-    val s: Square = Square(4, 3, 5)
-    s.rotate(RotateDirection.Clockwise, 3, -3)
-    println(f)
-    println(c)
-    println(s)
-//    println(f2.area())
+            item.rotate(RotateDirection.CounterClockwise, 3, -3)
+            println("Counter clockwise rotated: $item")
 
+            item.resize(4)
+            println("Zoomed: $item")
+        }
+
+        try { rect.resize(0) }
+        catch (e: IllegalArgumentException) {
+            println("Error: ${e.message}")
+            }
+
+        }
 }
