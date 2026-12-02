@@ -1,6 +1,9 @@
 // сочетание определения класса и конструктора одновременно объявляет переменные и задаёт их значения
 class Rect(var x: Int, var y: Int, var width: Int, var height: Int) : Movable, Figure(0), Transforming {
     var color: Int = -1 // при объявлении каждое поле нужно инициализировать
+    init {
+        require(width > 0 && height > 0) {"width and height can't be negative or zero"}
+    }
 
     lateinit var name: String // значение на момент определения неизвестно (только для объектных типов)
     // дополнительный конструктор вызывает основной

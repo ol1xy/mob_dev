@@ -1,5 +1,8 @@
 class Square(var x: Int, var y: Int, var side: Int) : Movable, Figure(0), Transforming  {
-    // TODO: реализовать интерфейс Transforming
+    init {
+        require(side > 0) { "side can't be negative or zero" }
+    }
+
     override fun move(dx: Int, dy: Int) {
         x += dx; y += dy
     }

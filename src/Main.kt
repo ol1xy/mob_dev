@@ -7,8 +7,17 @@ fun main() {
 
     for (item in transformingFigures) {
         println("Init: $item")
-        if (item is Movable) item.move(12, 2); println("After moving: $item")
+
+        if (item is Movable) item.move(12, 2)
+        println("After moving: $item")
+
         if (item is Transforming) {
+            try {
+                item.resize(0)
+            } catch (e: IllegalArgumentException) {
+                println("Error: ${e.message}")
+            }
+
             item.rotate(RotateDirection.Clockwise, 3, -3)
             println("Clockwise rotated: $item")
 
@@ -19,10 +28,6 @@ fun main() {
             println("Zoomed: $item")
         }
 
-        try { rect.resize(0) }
-        catch (e: IllegalArgumentException) {
-            println("Error: ${e.message}")
-            }
 
-        }
+    }
 }

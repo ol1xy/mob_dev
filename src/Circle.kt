@@ -1,6 +1,10 @@
 import kotlin.math.PI
 
 class Circle(var x: Int, var y: Int, var radius: Int): Figure(0) , Transforming, Movable {
+    init {
+        require(radius > 0) { "radius must be positive" }
+    }
+
     override fun area(): Float {
         return  (PI * radius * radius).toFloat()
     }
@@ -21,6 +25,6 @@ class Circle(var x: Int, var y: Int, var radius: Int): Figure(0) , Transforming,
     }
 
     override fun toString(): String {
-        return "Circle(x=$x, y=$y, radius = $radius, area=${area()})"
+        return "Circle(x=$x, y=$y, radius=$radius, area=${area()})"
     }
 }
